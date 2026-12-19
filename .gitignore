@@ -1,4 +1,18 @@
-﻿ConfigDumpInfo.xml
+﻿# Служебные файлы выгрузки 1С
+ConfigDumpInfo.xml
 DumpFilesIndex.txt
+
+# Двоичные дампы и локальные базы
+*.dt
+*.1CD
+*.CD
+
+# Временные файлы
+*.log
+*.tmp
+*.bak
+
+# Локальные каталоги
 /build/
-.vscode/
+/.vscode/
+/ib/

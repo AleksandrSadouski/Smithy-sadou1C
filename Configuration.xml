@@ -248,10 +248,12 @@
 			<Catalog>Мастера</Catalog>
 			<Catalog>Заказчики</Catalog>
 			<Catalog>Материалы</Catalog>
+			<Catalog>Изделия</Catalog>
 			<Enum>ТипыМастеров</Enum>
 			<Enum>ТипыЗаказчиков</Enum>
 			<Enum>ЕдиницыУчётаМатериалов</Enum>
 			<Enum>ТипыМатериалов</Enum>
+			<Enum>ТипыИзделий</Enum>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>

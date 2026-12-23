@@ -247,8 +247,11 @@
 			<Language>Русский</Language>
 			<Catalog>Мастера</Catalog>
 			<Catalog>Заказчики</Catalog>
+			<Catalog>Материалы</Catalog>
 			<Enum>ТипыМастеров</Enum>
 			<Enum>ТипыЗаказчиков</Enum>
+			<Enum>ТипыВесЕдИзм</Enum>
+			<Enum>ТипыМатериалов</Enum>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>

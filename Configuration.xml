@@ -250,7 +250,7 @@
 			<Catalog>Материалы</Catalog>
 			<Enum>ТипыМастеров</Enum>
 			<Enum>ТипыЗаказчиков</Enum>
-			<Enum>ТипыВесЕдИзм</Enum>
+			<Enum>ЕдиницыУчётаМатериалов</Enum>
 			<Enum>ТипыМатериалов</Enum>
 		</ChildObjects>
 	</Configuration>

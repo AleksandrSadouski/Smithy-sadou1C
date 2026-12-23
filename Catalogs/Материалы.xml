@@ -41,7 +41,7 @@
 			<Owners/>
 			<SubordinationUse>ToItems</SubordinationUse>
 			<CodeLength>9</CodeLength>
-			<DescriptionLength>25</DescriptionLength>
+			<DescriptionLength>45</DescriptionLength>
 			<CodeType>String</CodeType>
 			<CodeAllowedLength>Variable</CodeAllowedLength>
 			<CodeSeries>WholeCatalog</CodeSeries>
@@ -379,11 +379,11 @@
 			</Attribute>
 			<Attribute uuid="e9e6d308-7551-4886-855e-1856a11fb092">
 				<Properties>
-					<Name>МатериалВесЧисло</Name>
+					<Name>МатериалЕдИзмЧисло</Name>
 					<Synonym>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>Вес (число)</v8:content>
+							<v8:content>Количество материала</v8:content>
 						</v8:item>
 					</Synonym>
 					<Comment/>
@@ -424,16 +424,16 @@
 			</Attribute>
 			<Attribute uuid="92c74578-cc84-4b26-a7ba-e1f45f205840">
 				<Properties>
-					<Name>МатериалВесЕдИзм</Name>
+					<Name>МатериалЕдИзм</Name>
 					<Synonym>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>Вес (единица измерения)</v8:content>
+							<v8:content>Единица измерения</v8:content>
 						</v8:item>
 					</Synonym>
 					<Comment/>
 					<Type>
-						<v8:Type>cfg:EnumRef.ТипыВесЕдИзм</v8:Type>
+						<v8:Type>cfg:EnumRef.ЕдиницыУчётаМатериалов</v8:Type>
 					</Type>
 					<PasswordMode>false</PasswordMode>
 					<Format/>

@@ -379,7 +379,7 @@
 			</Attribute>
 			<Attribute uuid="e9e6d308-7551-4886-855e-1856a11fb092">
 				<Properties>
-					<Name>МатериалЕдИзмЧисло</Name>
+					<Name>МатериалКоличество</Name>
 					<Synonym>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -391,7 +391,7 @@
 						<v8:Type>xs:decimal</v8:Type>
 						<v8:NumberQualifiers>
 							<v8:Digits>10</v8:Digits>
-							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:FractionDigits>3</v8:FractionDigits>
 							<v8:AllowedSign>Nonnegative</v8:AllowedSign>
 						</v8:NumberQualifiers>
 					</Type>

@@ -28,7 +28,7 @@
 			<Synonym>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>Заказчики</v8:content>
+					<v8:content>Список заказчиков</v8:content>
 				</v8:item>
 			</Synonym>
 			<Comment/>
@@ -339,11 +339,11 @@
 		<ChildObjects>
 			<Attribute uuid="2a2f582e-041e-4495-83ef-ac1ac4271563">
 				<Properties>
-					<Name>ТипЗаказчика</Name>
+					<Name>Вид</Name>
 					<Synonym>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>Тип заказчика</v8:content>
+							<v8:content>Вид заказчика</v8:content>
 						</v8:item>
 					</Synonym>
 					<Comment/>
@@ -379,7 +379,7 @@
 			</Attribute>
 			<Attribute uuid="eb30d6c3-f02a-4fce-a5d1-fcc672c180b3">
 				<Properties>
-					<Name>АдресЗаказчика</Name>
+					<Name>Адрес</Name>
 					<Synonym>
 						<v8:item>
 							<v8:lang>ru</v8:lang>

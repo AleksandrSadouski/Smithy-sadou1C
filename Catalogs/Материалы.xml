@@ -348,7 +348,7 @@
 					</Synonym>
 					<Comment/>
 					<Type>
-						<v8:Type>cfg:EnumRef.ТипыМатериалов</v8:Type>
+						<v8:Type>cfg:EnumRef.ВидыМатериалов</v8:Type>
 					</Type>
 					<PasswordMode>false</PasswordMode>
 					<Format/>
@@ -433,7 +433,7 @@
 					</Synonym>
 					<Comment/>
 					<Type>
-						<v8:Type>cfg:EnumRef.ЕдиницыУчётаМатериалов</v8:Type>
+						<v8:Type>cfg:EnumRef.ВидыЕдиницИзмерения</v8:Type>
 					</Type>
 					<PasswordMode>false</PasswordMode>
 					<Format/>

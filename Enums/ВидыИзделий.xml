@@ -1,26 +1,26 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
-	<Enum uuid="9d34a6d9-c29c-4121-9d47-457ad85d3157">
+	<Enum uuid="33cac768-87c0-49f2-9224-97593b6ab48b">
 		<InternalInfo>
-			<xr:GeneratedType name="EnumRef.ТипыЗаказчиков" category="Ref">
-				<xr:TypeId>dc1d6043-e57a-48f6-8b92-4d8a5873251b</xr:TypeId>
-				<xr:ValueId>2aed897e-a01b-4441-a4c3-512186870399</xr:ValueId>
+			<xr:GeneratedType name="EnumRef.ВидыИзделий" category="Ref">
+				<xr:TypeId>e789ac71-86cd-4fd7-a666-c31dae7bc4a4</xr:TypeId>
+				<xr:ValueId>eb47805a-7788-40bd-9fe5-c9e857f3a371</xr:ValueId>
 			</xr:GeneratedType>
-			<xr:GeneratedType name="EnumManager.ТипыЗаказчиков" category="Manager">
-				<xr:TypeId>ad750290-93d8-4d85-bd73-0ffcac55beee</xr:TypeId>
-				<xr:ValueId>05d5c102-d88a-4b6e-99d8-c3ca2fd38a81</xr:ValueId>
+			<xr:GeneratedType name="EnumManager.ВидыИзделий" category="Manager">
+				<xr:TypeId>2ad36879-b284-4422-bfde-05ef52c5da6b</xr:TypeId>
+				<xr:ValueId>fd7ebb88-a631-476b-938c-9bc8039420e9</xr:ValueId>
 			</xr:GeneratedType>
-			<xr:GeneratedType name="EnumList.ТипыЗаказчиков" category="List">
-				<xr:TypeId>393042f8-c73b-44f5-9581-cd257a2429bf</xr:TypeId>
-				<xr:ValueId>28f877ce-a806-4f1d-8cf0-56ac664f23d2</xr:ValueId>
+			<xr:GeneratedType name="EnumList.ВидыИзделий" category="List">
+				<xr:TypeId>b92e2c0c-6faf-481c-9ba2-3ba0b08c730b</xr:TypeId>
+				<xr:ValueId>29b4121e-0bac-4d97-976a-777acc8d5450</xr:ValueId>
 			</xr:GeneratedType>
 		</InternalInfo>
 		<Properties>
-			<Name>ТипыЗаказчиков</Name>
+			<Name>ВидыИзделий</Name>
 			<Synonym>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>Типы заказчиков</v8:content>
+					<v8:content>Виды изделий</v8:content>
 				</v8:item>
 			</Synonym>
 			<Comment/>
@@ -38,37 +38,61 @@
 			<ChoiceHistoryOnInput>Auto</ChoiceHistoryOnInput>
 		</Properties>
 		<ChildObjects>
-			<EnumValue uuid="32a18756-389f-4c15-80eb-6b3ef4f71d12">
+			<EnumValue uuid="eb76e382-80f2-4760-aed6-36c87d85aeaa">
 				<Properties>
-					<Name>Герой</Name>
+					<Name>Оружие</Name>
 					<Synonym>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>Герой</v8:content>
+							<v8:content>Оружие</v8:content>
 						</v8:item>
 					</Synonym>
 					<Comment/>
 				</Properties>
 			</EnumValue>
-			<EnumValue uuid="7d484615-52aa-4929-a4ae-78848cbc5799">
+			<EnumValue uuid="dc6751d6-4ba1-4496-ae93-f44e94044f3b">
 				<Properties>
-					<Name>Гильдия</Name>
+					<Name>Броня</Name>
 					<Synonym>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>Гильдия</v8:content>
+							<v8:content>Броня</v8:content>
 						</v8:item>
 					</Synonym>
 					<Comment/>
 				</Properties>
 			</EnumValue>
-			<EnumValue uuid="38fce8a0-9567-406a-8826-82e5ce5c2acb">
+			<EnumValue uuid="6df760e8-231c-479d-9213-fa18b94a6cc6">
 				<Properties>
-					<Name>Цейхгауз</Name>
+					<Name>Инструменты</Name>
 					<Synonym>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>Цейхгауз</v8:content>
+							<v8:content>Инструменты</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="47746dd6-85ff-46b8-9ae2-91e5ae7cf001">
+				<Properties>
+					<Name>Аксессуары</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Аксессуары</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="e40b4f48-eef6-4a7a-b7c5-4e41fcc43266">
+				<Properties>
+					<Name>Прочее</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Прочее</v8:content>
 						</v8:item>
 					</Synonym>
 					<Comment/>

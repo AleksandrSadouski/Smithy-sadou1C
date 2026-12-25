@@ -2,25 +2,25 @@
 <MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<Enum uuid="fdbe48b3-f20d-4e15-90f4-3165e6482c5a">
 		<InternalInfo>
-			<xr:GeneratedType name="EnumRef.ТипыМатериалов" category="Ref">
+			<xr:GeneratedType name="EnumRef.ВидыМатериалов" category="Ref">
 				<xr:TypeId>e51421c1-991b-4073-820d-51e2fc78c770</xr:TypeId>
 				<xr:ValueId>d5999b33-46d8-4f12-b7ff-983c664d4f63</xr:ValueId>
 			</xr:GeneratedType>
-			<xr:GeneratedType name="EnumManager.ТипыМатериалов" category="Manager">
+			<xr:GeneratedType name="EnumManager.ВидыМатериалов" category="Manager">
 				<xr:TypeId>878a9c58-8136-4e24-898c-74ced4d920aa</xr:TypeId>
 				<xr:ValueId>de78171d-06c8-4ddc-9d6b-8833f425d7a1</xr:ValueId>
 			</xr:GeneratedType>
-			<xr:GeneratedType name="EnumList.ТипыМатериалов" category="List">
+			<xr:GeneratedType name="EnumList.ВидыМатериалов" category="List">
 				<xr:TypeId>587edfad-138f-44c9-8a7e-5c272e3eeb4f</xr:TypeId>
 				<xr:ValueId>1695c26a-23e7-4e65-81f6-455c56adb46b</xr:ValueId>
 			</xr:GeneratedType>
 		</InternalInfo>
 		<Properties>
-			<Name>ТипыМатериалов</Name>
+			<Name>ВидыМатериалов</Name>
 			<Synonym>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>Типы материалов</v8:content>
+					<v8:content>Виды материалов</v8:content>
 				</v8:item>
 			</Synonym>
 			<Comment/>
@@ -88,11 +88,11 @@
 			</EnumValue>
 			<EnumValue uuid="fb87eb04-859a-4218-819b-643bcad1dc49">
 				<Properties>
-					<Name>Минерал</Name>
+					<Name>ДрагоценныйКамень</Name>
 					<Synonym>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>Минерал</v8:content>
+							<v8:content>Драгоценный камень</v8:content>
 						</v8:item>
 					</Synonym>
 					<Comment/>

@@ -2,25 +2,25 @@
 <MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<Enum uuid="d1f6f369-92d2-4bda-ae8f-d5855b305c5f">
 		<InternalInfo>
-			<xr:GeneratedType name="EnumRef.ТипыМастеров" category="Ref">
+			<xr:GeneratedType name="EnumRef.ВидыМастеров" category="Ref">
 				<xr:TypeId>8e4af6e7-b305-4df1-a932-d53f980b0c3d</xr:TypeId>
 				<xr:ValueId>0d54b844-6184-4994-9ed9-dc8af37fb1e9</xr:ValueId>
 			</xr:GeneratedType>
-			<xr:GeneratedType name="EnumManager.ТипыМастеров" category="Manager">
+			<xr:GeneratedType name="EnumManager.ВидыМастеров" category="Manager">
 				<xr:TypeId>679a1e0e-564c-42f0-8b98-a089a5a86b3b</xr:TypeId>
 				<xr:ValueId>6ab783dd-897e-4350-b741-b8d7fb609f8f</xr:ValueId>
 			</xr:GeneratedType>
-			<xr:GeneratedType name="EnumList.ТипыМастеров" category="List">
+			<xr:GeneratedType name="EnumList.ВидыМастеров" category="List">
 				<xr:TypeId>c7c32a74-a91c-49a1-b92c-3b2c1a781b5e</xr:TypeId>
 				<xr:ValueId>e766cc62-15d2-4a91-81d2-b3433362e511</xr:ValueId>
 			</xr:GeneratedType>
 		</InternalInfo>
 		<Properties>
-			<Name>ТипыМастеров</Name>
+			<Name>ВидыМастеров</Name>
 			<Synonym>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>Типы мастеров</v8:content>
+					<v8:content>Виды мастеров</v8:content>
 				</v8:item>
 			</Synonym>
 			<Comment/>
@@ -74,102 +74,6 @@
 					<Comment/>
 				</Properties>
 			</EnumValue>
-			<EnumValue uuid="efae74d0-6242-42e4-bb0c-f9fd37e0b149">
-				<Properties>
-					<Name>Ножовщик</Name>
-					<Synonym>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>Ножовщик</v8:content>
-						</v8:item>
-					</Synonym>
-					<Comment/>
-				</Properties>
-			</EnumValue>
-			<EnumValue uuid="cecd6cac-b818-4f77-8d5e-7ac379b24be2">
-				<Properties>
-					<Name>Коваль</Name>
-					<Synonym>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>Коваль</v8:content>
-						</v8:item>
-					</Synonym>
-					<Comment/>
-				</Properties>
-			</EnumValue>
-			<EnumValue uuid="56edfeca-7484-40e0-8f4c-7ed8f52d7f53">
-				<Properties>
-					<Name>Замочник</Name>
-					<Synonym>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>Замочник</v8:content>
-						</v8:item>
-					</Synonym>
-					<Comment/>
-				</Properties>
-			</EnumValue>
-			<EnumValue uuid="d7c67eaa-31bc-44dd-b513-576a512ca196">
-				<Properties>
-					<Name>Литейщик</Name>
-					<Synonym>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>Литейщик</v8:content>
-						</v8:item>
-					</Synonym>
-					<Comment/>
-				</Properties>
-			</EnumValue>
-			<EnumValue uuid="7524571d-763f-4d10-8020-440b5dc3e5e2">
-				<Properties>
-					<Name>Древковщик</Name>
-					<Synonym>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>Древковщик</v8:content>
-						</v8:item>
-					</Synonym>
-					<Comment/>
-				</Properties>
-			</EnumValue>
-			<EnumValue uuid="196cd6cf-7126-4e52-bd85-7b158825995b">
-				<Properties>
-					<Name>Чешуйник</Name>
-					<Synonym>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>Чешуйник</v8:content>
-						</v8:item>
-					</Synonym>
-					<Comment/>
-				</Properties>
-			</EnumValue>
-			<EnumValue uuid="25995e3b-1b59-4489-84b0-ce423862873e">
-				<Properties>
-					<Name>Пиромант</Name>
-					<Synonym>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>Пиромант</v8:content>
-						</v8:item>
-					</Synonym>
-					<Comment/>
-				</Properties>
-			</EnumValue>
-			<EnumValue uuid="4c09b1f1-328e-437a-b89b-d4344eb76670">
-				<Properties>
-					<Name>Очиститель</Name>
-					<Synonym>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>Очиститель</v8:content>
-						</v8:item>
-					</Synonym>
-					<Comment/>
-				</Properties>
-			</EnumValue>
 			<EnumValue uuid="5dd665f6-2a91-4d56-aa76-e31d9b8e7294">
 				<Properties>
 					<Name>Антигросстройц</Name>
@@ -213,6 +117,30 @@
 						<v8:item>
 							<v8:lang>ru</v8:lang>
 							<v8:content>Ювелир</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="fe82d340-6ca5-4052-beda-03f2f5dcfa3a">
+				<Properties>
+					<Name>Артефактор</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Артефактор</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="80e284ee-9903-4a70-b968-68b7d98344a3">
+				<Properties>
+					<Name>Белокузнец</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Белокузнец</v8:content>
 						</v8:item>
 					</Synonym>
 					<Comment/>

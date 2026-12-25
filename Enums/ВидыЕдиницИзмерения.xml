@@ -2,25 +2,25 @@
 <MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<Enum uuid="f6e2764b-4370-4a41-8804-2440c84805ed">
 		<InternalInfo>
-			<xr:GeneratedType name="EnumRef.ЕдиницыУчётаМатериалов" category="Ref">
+			<xr:GeneratedType name="EnumRef.ВидыЕдиницИзмерения" category="Ref">
 				<xr:TypeId>07033bb7-b474-44d2-91a6-8cef66d58e1a</xr:TypeId>
 				<xr:ValueId>154eca1c-ab2d-4a5e-86f2-125ecffad912</xr:ValueId>
 			</xr:GeneratedType>
-			<xr:GeneratedType name="EnumManager.ЕдиницыУчётаМатериалов" category="Manager">
+			<xr:GeneratedType name="EnumManager.ВидыЕдиницИзмерения" category="Manager">
 				<xr:TypeId>0d1f8710-1733-445d-9744-b00ea195fade</xr:TypeId>
 				<xr:ValueId>2faa328e-0a7c-4a4a-89ff-5439beda304c</xr:ValueId>
 			</xr:GeneratedType>
-			<xr:GeneratedType name="EnumList.ЕдиницыУчётаМатериалов" category="List">
+			<xr:GeneratedType name="EnumList.ВидыЕдиницИзмерения" category="List">
 				<xr:TypeId>a9443b97-c2f5-4bf4-a6a7-e048d91022e4</xr:TypeId>
 				<xr:ValueId>329b3bed-f5cc-4e15-aaca-a626aeebeda4</xr:ValueId>
 			</xr:GeneratedType>
 		</InternalInfo>
 		<Properties>
-			<Name>ЕдиницыУчётаМатериалов</Name>
+			<Name>ВидыЕдиницИзмерения</Name>
 			<Synonym>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>Единицы учёта материалов</v8:content>
+					<v8:content>Виды единиц измерения</v8:content>
 				</v8:item>
 			</Synonym>
 			<Comment/>
@@ -40,7 +40,7 @@
 		<ChildObjects>
 			<EnumValue uuid="ecf34d65-f6c3-4b87-87e7-dd39145d39c5">
 				<Properties>
-					<Name>г</Name>
+					<Name>Грамм</Name>
 					<Synonym>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -50,21 +50,9 @@
 					<Comment/>
 				</Properties>
 			</EnumValue>
-			<EnumValue uuid="66233f59-fe91-49fa-9afb-5b2e8a9f06ce">
-				<Properties>
-					<Name>шт</Name>
-					<Synonym>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>шт</v8:content>
-						</v8:item>
-					</Synonym>
-					<Comment/>
-				</Properties>
-			</EnumValue>
 			<EnumValue uuid="e8d60245-4626-4b22-988e-4900389e1eb6">
 				<Properties>
-					<Name>кг</Name>
+					<Name>Килограмм</Name>
 					<Synonym>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -76,7 +64,7 @@
 			</EnumValue>
 			<EnumValue uuid="c0c6af92-c382-41c8-8872-9a4d3e4ec6ca">
 				<Properties>
-					<Name>т</Name>
+					<Name>Тонн</Name>
 					<Synonym>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -86,45 +74,9 @@
 					<Comment/>
 				</Properties>
 			</EnumValue>
-			<EnumValue uuid="2e8a857c-f5ed-4479-910a-429fdee0740f">
-				<Properties>
-					<Name>фунт</Name>
-					<Synonym>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>фунт</v8:content>
-						</v8:item>
-					</Synonym>
-					<Comment/>
-				</Properties>
-			</EnumValue>
-			<EnumValue uuid="c64a0216-f692-4288-96bb-43b45afb1dbd">
-				<Properties>
-					<Name>унц</Name>
-					<Synonym>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>унц</v8:content>
-						</v8:item>
-					</Synonym>
-					<Comment/>
-				</Properties>
-			</EnumValue>
-			<EnumValue uuid="88c2b4c1-ee2a-4d4d-8558-c74562f0d81b">
-				<Properties>
-					<Name>слиток</Name>
-					<Synonym>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>слиток</v8:content>
-						</v8:item>
-					</Synonym>
-					<Comment/>
-				</Properties>
-			</EnumValue>
 			<EnumValue uuid="140123b2-34e9-4abd-8bad-945d5ca7d8a4">
 				<Properties>
-					<Name>л</Name>
+					<Name>Литр</Name>
 					<Synonym>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -136,11 +88,71 @@
 			</EnumValue>
 			<EnumValue uuid="6bb7cf55-9cb9-4518-b778-0fe081a735ab">
 				<Properties>
-					<Name>мл</Name>
+					<Name>Миллилитр</Name>
 					<Synonym>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
 							<v8:content>мл</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="36522aa4-1a74-4541-ba81-5dd04793a5a3">
+				<Properties>
+					<Name>Миллиграмм</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>мг</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="04180f96-8fa5-4f8d-976d-7d58b7b66fd7">
+				<Properties>
+					<Name>Центнер</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ц</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="ab2e553a-00fb-404d-80c4-28e77c1e16b7">
+				<Properties>
+					<Name>МетрКв</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>м²</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="dc335fca-aae7-4b08-bd97-9751655b7585">
+				<Properties>
+					<Name>МетрКуб</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>м³</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="431cd479-cad5-4c92-b35b-5838b389aa4a">
+				<Properties>
+					<Name>ДециметрКв</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>дм²</v8:content>
 						</v8:item>
 					</Synonym>
 					<Comment/>

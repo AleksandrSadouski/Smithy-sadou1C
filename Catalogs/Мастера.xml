@@ -339,11 +339,11 @@
 		<ChildObjects>
 			<Attribute uuid="7cdb5d8c-7868-425d-9cb4-fa43b53c6c52">
 				<Properties>
-					<Name>ТипМастера</Name>
+					<Name>Вид</Name>
 					<Synonym>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>Тип мастера</v8:content>
+							<v8:content>Вид мастера</v8:content>
 						</v8:item>
 					</Synonym>
 					<Comment/>
@@ -379,7 +379,7 @@
 			</Attribute>
 			<Attribute uuid="f3771275-f84f-4a76-ba46-1e51a38de5a6">
 				<Properties>
-					<Name>УровеньМастера</Name>
+					<Name>Уровень</Name>
 					<Synonym>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
